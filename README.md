@@ -42,7 +42,7 @@ Loaded the cleaned data into SQLite and queried it from the notebook:
 - Additions grew quickly from 2016 and peaked in 2019 at about 2,000 titles a year. [Add: whether 2021 is a full year. The latest date_added in the data is ** Timestamp('2021-09-25 00:00:00') **, so say whether the drop after 2019 is real or because the data stops part-way through the year.]
 - The United States has the most titles by a wide margin, followed by India, the United Kingdom, Canada and France.
 - TV-MA and TV-14 are the most common ratings.
-- Then last we check which country has number of titles of every country and Order By top 10 and Limit only 10 and then I get the result of the UNITED STATES as a NO 1 has the total tiles of 2809 and the Least one was Egypt has the total count of 106
+- Then last we check which country has number of titles of every country and Order By top 10 and Limit only 10 and then I get the result of the UNITED STATES as a NO 1 has the total tiles of 3680   and the Least one was Mexico has the total count of 169
 
 ## Limitations
 - The data covers only the titles in this Kaggle file, and it ends at **[latest date_added]**.
