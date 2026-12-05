@@ -6,7 +6,7 @@ An end-to-end data analysis of Netflix titles using **Python (Pandas), SQL (SQLi
 How has Netflix's catalogue grown over time, and what kind of content does it contain (movies vs TV shows, countries, ratings)?
 
 ## Data
-- Source: Netflix Movies and TV Shows dataset from Kaggle. [paste the Kaggle link here]
+- Source: Netflix Movies and TV Shows dataset from Kaggle. [https://www.kaggle.com/datasets/shivamb/netflix-shows]
 - 8,807 raw rows and 12 columns (show_id, type, title, director, cast, country, date_added, release_year, rating, duration, listed_in, description).
 - Final cleaned dataset: **8,790 titles**.
 
@@ -27,7 +27,7 @@ Python 3.9, Pandas, SQLite, Jupyter Notebook (VS Code), Power BI Desktop.
 Loaded the cleaned data into SQLite and queried it from the notebook:
 - Titles added per year (`GROUP BY year_added`)
 - Top 10 countries by number of titles
-- Average movie length in minutes (`WHERE duration_unit = 'min'`): **[your result] minutes**
+- Average movie length in minutes (`WHERE duration_unit = 'min'`): **[99.6] minutes**
 - Rating counts split by type (Movie vs TV Show)
 
 ## Dashboard (Power BI)
@@ -39,10 +39,10 @@ Loaded the cleaned data into SQLite and queried it from the notebook:
 
 ## Findings
 - The catalogue is mostly movies: 6,126 movies against 2,664 TV shows.
-- Additions grew quickly from 2016 and peaked in 2019 at about 2,000 titles a year. [Add: whether 2021 is a full year. The latest date_added in the data is **[your result]**, so say whether the drop after 2019 is real or because the data stops part-way through the year.]
+- Additions grew quickly from 2016 and peaked in 2019 at about 2,000 titles a year. [Add: whether 2021 is a full year. The latest date_added in the data is **[1498]**, so say whether the drop after 2019 is real or because the data stops part-way through the year.]
 - The United States has the most titles by a wide margin, followed by India, the United Kingdom, Canada and France.
 - TV-MA and TV-14 are the most common ratings.
-- [Add one finding of your own from the charts, in your own words.]
+- [Then last we check which country has number of titles of every country and Order By top 10 and Limit only 10 and then I get the result of the UNITED STATES as a NO 1 has the total tiles of 2809 and the Least one was Egypt has the total count of 106]
 
 ## Limitations
 - The data covers only the titles in this Kaggle file, and it ends at **[latest date_added]**.
