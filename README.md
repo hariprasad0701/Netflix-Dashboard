@@ -31,7 +31,7 @@ Loaded the cleaned data into SQLite and queried it from the notebook:
 - Rating counts split by type (Movie vs TV Show)
 
 ## Dashboard (Power BI)
-![Dashboard](dashboard/Netflix_Dashboard.png)
+![Dashboard](Netflix_Dashboard.png)
 
 - Cards: 8,790 total titles, 6,126 movies, 2,664 TV shows
 - Charts: titles added per year, top 10 countries, titles by rating
